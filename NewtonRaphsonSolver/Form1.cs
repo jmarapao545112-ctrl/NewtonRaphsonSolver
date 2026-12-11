@@ -6,5 +6,10 @@ namespace NewtonRaphsonSolver
         {
             InitializeComponent();
         }
+
+        private void grpIteration_Enter(object sender, EventArgs e)
+        {
+
+        }
     }
 }
