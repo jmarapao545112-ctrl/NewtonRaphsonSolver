@@ -68,6 +68,7 @@
             lblFX = new Label();
             txtInitialValue = new TextBox();
             lblInitialValue = new Label();
+            btnLoadSample = new Button();
             mainLayout.SuspendLayout();
             pnlHeader.SuspendLayout();
             contentLayout.SuspendLayout();
@@ -338,6 +339,7 @@
             // grpConvergence
             // 
             grpConvergence.BackColor = Color.AliceBlue;
+            grpConvergence.Controls.Add(btnLoadSample);
             grpConvergence.Controls.Add(txtEa);
             grpConvergence.Controls.Add(btnCalculate);
             grpConvergence.Controls.Add(pictureBox2);
@@ -537,6 +539,18 @@
             lblInitialValue.TabIndex = 0;
             lblInitialValue.Text = "Initial Value (x):";
             // 
+            // btnLoadSample
+            // 
+            btnLoadSample.BackColor = Color.Silver;
+            btnLoadSample.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnLoadSample.Location = new Point(11, 592);
+            btnLoadSample.Name = "btnLoadSample";
+            btnLoadSample.Size = new Size(112, 29);
+            btnLoadSample.TabIndex = 12;
+            btnLoadSample.Text = "Load Sample";
+            btnLoadSample.UseVisualStyleBackColor = false;
+            btnLoadSample.Click += btnLoadSample_Click;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -605,5 +619,6 @@
         private Label lblInitialValue;
         private PictureBox pictureBox1;
         private PictureBox pictureBox2;
+        private Button btnLoadSample;
     }
 }

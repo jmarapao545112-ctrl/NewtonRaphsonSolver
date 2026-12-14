@@ -26,6 +26,7 @@ namespace NewtonRaphsonSolver
             txtFunction.TextChanged += txtFunction_TextChanged;
             txtFunction.Leave += txtFunction_Leave;
             AcceptButton = btnCalculate;   // Enter key = Calculate
+            btnLoadSample.Click += btnLoadSample_Click;
 
             ClearAll();
         }
@@ -271,5 +272,18 @@ namespace NewtonRaphsonSolver
         private void ShowError(string message) =>
             MessageBox.Show(this, message, "Newton-Raphson Solver",
                             MessageBoxButtons.OK, MessageBoxIcon.Warning);
+
+        private void btnLoadSample_Click(object? sender, EventArgs e)
+        {
+            SetVariable("x");
+
+            SetFunctionText("f(x) = x^3 - x - 1");
+
+            txtInitialValue.Text = "1.5";
+            txtEa.Text = "0.0001";
+
+            // Automatically calculate the sample
+            btnCalculate.PerformClick();
+        }
     }
 }
