@@ -176,7 +176,7 @@ namespace NewtonRaphsonSolver
                 dgvIterations.Rows.Add(k, Show(x0), Show(x1), Show(fx), Show(fpx),
                                        ea.HasValue ? Show(ea.Value) : "---");
 
-                if (fx == 0 || ea <= tolerance) return;
+                if (ea <= tolerance) return;
 
                 previousF = fx;
                 x0 = x1;
