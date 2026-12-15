@@ -28,10 +28,11 @@
         /// </summary>
         private void InitializeComponent()
         {
-            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
+            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
             mainLayout = new TableLayoutPanel();
             pnlHeader = new Panel();
+            pictureBox3 = new PictureBox();
             btnClear = new Button();
             lblAppTitle = new Label();
             contentLayout = new TableLayoutPanel();
@@ -52,6 +53,7 @@
             txtFirstDerivative = new TextBox();
             lblFirstDerivative = new Label();
             grpConvergence = new GroupBox();
+            btnLoadSample = new Button();
             txtEa = new TextBox();
             btnCalculate = new Button();
             pictureBox2 = new PictureBox();
@@ -68,9 +70,9 @@
             lblFX = new Label();
             txtInitialValue = new TextBox();
             lblInitialValue = new Label();
-            btnLoadSample = new Button();
             mainLayout.SuspendLayout();
             pnlHeader.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox3).BeginInit();
             contentLayout.SuspendLayout();
             grpFunction.SuspendLayout();
             grpTable.SuspendLayout();
@@ -101,6 +103,7 @@
             // pnlHeader
             // 
             pnlHeader.BackColor = Color.DarkSlateBlue;
+            pnlHeader.Controls.Add(pictureBox3);
             pnlHeader.Controls.Add(btnClear);
             pnlHeader.Controls.Add(lblAppTitle);
             pnlHeader.Dock = DockStyle.Fill;
@@ -111,17 +114,27 @@
             pnlHeader.Size = new Size(1052, 49);
             pnlHeader.TabIndex = 0;
             // 
+            // pictureBox3
+            // 
+            pictureBox3.Image = (Image)resources.GetObject("pictureBox3.Image");
+            pictureBox3.Location = new Point(8, 7);
+            pictureBox3.Name = "pictureBox3";
+            pictureBox3.Size = new Size(37, 34);
+            pictureBox3.SizeMode = PictureBoxSizeMode.StretchImage;
+            pictureBox3.TabIndex = 2;
+            pictureBox3.TabStop = false;
+            // 
             // btnClear
             // 
             btnClear.Anchor = AnchorStyles.Top | AnchorStyles.Right;
             btnClear.BackColor = Color.Silver;
             btnClear.Font = new Font("Segoe UI Semibold", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnClear.ForeColor = Color.Black;
-            btnClear.Location = new Point(957, 9);
+            btnClear.Location = new Point(948, 9);
             btnClear.Name = "btnClear";
-            btnClear.Size = new Size(87, 32);
+            btnClear.Size = new Size(96, 32);
             btnClear.TabIndex = 1;
-            btnClear.Text = "Clear";
+            btnClear.Text = "Clear All";
             btnClear.UseVisualStyleBackColor = false;
             // 
             // lblAppTitle
@@ -129,7 +142,7 @@
             lblAppTitle.AutoSize = true;
             lblAppTitle.Font = new Font("Segoe UI", 15F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblAppTitle.ForeColor = Color.White;
-            lblAppTitle.Location = new Point(8, 9);
+            lblAppTitle.Location = new Point(42, 7);
             lblAppTitle.Name = "lblAppTitle";
             lblAppTitle.Size = new Size(301, 35);
             lblAppTitle.TabIndex = 0;
@@ -365,6 +378,18 @@
             grpConvergence.TabStop = false;
             grpConvergence.Text = "Convergence Test";
             // 
+            // btnLoadSample
+            // 
+            btnLoadSample.BackColor = Color.Silver;
+            btnLoadSample.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnLoadSample.Location = new Point(11, 592);
+            btnLoadSample.Name = "btnLoadSample";
+            btnLoadSample.Size = new Size(112, 29);
+            btnLoadSample.TabIndex = 12;
+            btnLoadSample.Text = "Load Sample";
+            btnLoadSample.UseVisualStyleBackColor = false;
+            btnLoadSample.Click += btnLoadSample_Click;
+            // 
             // txtEa
             // 
             txtEa.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
@@ -539,18 +564,6 @@
             lblInitialValue.TabIndex = 0;
             lblInitialValue.Text = "Initial Value (x):";
             // 
-            // btnLoadSample
-            // 
-            btnLoadSample.BackColor = Color.Silver;
-            btnLoadSample.Font = new Font("Segoe UI", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnLoadSample.Location = new Point(11, 592);
-            btnLoadSample.Name = "btnLoadSample";
-            btnLoadSample.Size = new Size(112, 29);
-            btnLoadSample.TabIndex = 12;
-            btnLoadSample.Text = "Load Sample";
-            btnLoadSample.UseVisualStyleBackColor = false;
-            btnLoadSample.Click += btnLoadSample_Click;
-            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -565,6 +578,7 @@
             mainLayout.ResumeLayout(false);
             pnlHeader.ResumeLayout(false);
             pnlHeader.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox3).EndInit();
             contentLayout.ResumeLayout(false);
             grpFunction.ResumeLayout(false);
             grpFunction.PerformLayout();
@@ -620,5 +634,6 @@
         private PictureBox pictureBox1;
         private PictureBox pictureBox2;
         private Button btnLoadSample;
+        private PictureBox pictureBox3;
     }
 }
